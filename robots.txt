@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://totosloto4.it.com/sitemap.xml
